@@ -30,4 +30,4 @@ The code is here, you need to set the reference between the solution's projects 
 
 Now we're going to see how we can generate an API Restfull with Ribosome
 
-[Your first API generation]()
+[Your first API generation](https://github.com/synodetechnologies/Ribosome/wiki/Your-first-API-generation)
