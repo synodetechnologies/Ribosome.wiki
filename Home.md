@@ -14,7 +14,7 @@ You are now ready to start a new project!
 2. [Creating a DAL from existing DataBase](https://github.com/synodetechnologies/Ribosome/wiki/Generating-a-DAL-with-an-existing-DataBase)
 3. [Understanding API generation](https://github.com/synodetechnologies/Ribosome/wiki/Your-first-API-generation)
 4. [Creating a complete CRUD software](https://github.com/synodetechnologies/Ribosome/wiki/4.-Generating-a-full-working-CRUD-application)
-5. [IoC, partials, customize the code and stay compatible with a code regeneration]()
+5. [IoC, partials, customize the code and stay compatible with a code regeneration](https://github.com/synodetechnologies/Ribosome/wiki/5.-Advanced-use-cases)
 
 ## Coming next
 
