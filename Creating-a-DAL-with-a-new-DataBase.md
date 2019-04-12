@@ -1,5 +1,3 @@
-# Creating a new database and her assiociated DAL
-
 Here we are going to design a simple party organizer database and generate the DAL for it.
 <br>
 In the first step we will start with the concept of the Designers project of the solution (named **PartyOrganiser**) we want.
