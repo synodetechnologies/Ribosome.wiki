@@ -1,12 +1,12 @@
-Here we will see how we can generated a DAL from an existing database, for this sample we are going to use the AdventureWorks database provided by Microsoft.
+Here we will see how we can generated a DAL from an existing DataBase, for this sample we are going to use the AdventureWorks DataBase provided by Microsoft.
 <br>
 You need to have understand the [previous step](https://github.com/synodetechnologies/Ribosome/wiki/Creating-a-DAL-with-a-new-DataBase).
 
 ## Designers Project
 
-We've imported the AdventureWorks in our database (needed details are [here](https://docs.microsoft.com/en-us/sql/samples/adventureworks-install-configure?view=sql-server-2017)), note that we've deletde a geographic column for the purpose of this sample.
+We've imported the AdventureWorks in our DataBase(needed details are [here](https://docs.microsoft.com/en-us/sql/samples/adventureworks-install-configure?view=sql-server-2017)), note that we've deletde a geographic column for the purpose of this sample.
 <br>
-Then we've generated the edmx file from the database.
+Then we've generated the edmx file from the DataBase.
 <br>
 If you don't know how to do it, go [there](https://docs.microsoft.com/en-us/ef/ef6/modeling/designer/workflows/database-first), you likely need to start at the part 3, if your database already exist. 
 
