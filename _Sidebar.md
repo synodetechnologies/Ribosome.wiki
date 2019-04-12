@@ -2,4 +2,4 @@ Annexes
 <br>
 [Ribosome commands]()
 <br>
-[API's url and endpoint generated]()
+[API's url and endpoint generation]()
