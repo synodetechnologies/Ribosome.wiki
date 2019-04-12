@@ -125,4 +125,4 @@ private void CreateDB(IServiceProvider serviceProvider)
 
 In the next step we're going to see how to generate a DAL from an existing DB, we will use AdventureWorks!
 
-[Creating a DAL from existing DataBase](../2_ExistingDB/README.Markdown)
+[Creating a DAL from existing DataBase](https://github.com/synodetechnologies/Ribosome/wiki/Generating-a-DAL-with-an-existing-DataBase)
