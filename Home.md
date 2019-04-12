@@ -2,27 +2,6 @@ Welcome to the Ribosome wiki!
 
 Here we're going to explain how to use Ribosome to deliver some lines of codes!
 
-## What you get
-Layers that Ribosome can generate for you :
-
-1. Create a Data Access Layer (DAL) with an existing or a new DB
-	+ Expose more than 13 methods for each DB Objects 
-	+ Synchronize by delta data cluster
-	+ Have an audit-trail
-
-2. Expose a CRUD API Restfull with
-	+ Swagger compatible
-	+ HATEOAS link 
-	+ Versionning
-	+ Paginate
-	+ Sorts
-	+ Filters... with the respect of RFC 2616
-	
-3. Build the link between DAL and API to get a working software!
-
-Every layers manage logging events and are async compatible.
-
-
 ## Getting started
 After registering with our services (see=> **SAS**), you will need to install the below nuget package :
 
