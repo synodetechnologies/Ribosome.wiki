@@ -3,9 +3,9 @@ Welcome to the Ribosome wiki!
 Here we're going to explain how to use Ribosome to deliver some lines of codes!
 
 ## Getting started
-After registering with our services (see=> **SAS**), you will need to install the below nuget package :
+After registering with our services, you will need to install the below nuget package :
 
-**NUGET**
+**[SynodeTechnologies Designer Tools]()**
 
 You are now ready to start a new project!
 
